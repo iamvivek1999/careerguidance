@@ -1,0 +1,122 @@
+[
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "category": "Technology",
+    "description": "Analyze complex datasets to extract insights using statistics, programming, and machine learning.",
+    "salaryRange": "₹8–15 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "software-engineer",
+    "title": "Software Engineer",
+    "category": "Technology",
+    "description": "Design, develop, and maintain software applications for various industries.",
+    "salaryRange": "₹6–14 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "ui-ux-designer",
+    "title": "UI/UX Designer",
+    "category": "Design",
+    "description": "Create intuitive and visually appealing interfaces for web and mobile applications.",
+    "salaryRange": "₹4–9 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "graphic-designer",
+    "title": "Graphic Designer",
+    "category": "Design",
+    "description": "Create visually appealing designs for branding, marketing, and digital products.",
+    "salaryRange": "₹3–7 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "civil-engineer",
+    "title": "Civil Engineer",
+    "category": "Engineering",
+    "description": "Plan, design, and oversee construction of infrastructure projects.",
+    "salaryRange": "₹4–10 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "mechanical-engineer",
+    "title": "Mechanical Engineer",
+    "category": "Engineering",
+    "description": "Design, analyze, and manufacture mechanical systems and devices.",
+    "salaryRange": "₹4–9 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "doctor",
+    "title": "Doctor",
+    "category": "Healthcare",
+    "description": "Diagnose illnesses, prescribe treatments, and promote health and wellness.",
+    "salaryRange": "₹8–20 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "nurse",
+    "title": "Nurse",
+    "category": "Healthcare",
+    "description": "Provide medical care and emotional support to patients in hospitals and clinics.",
+    "salaryRange": "₹3–6 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "teacher",
+    "title": "Teacher",
+    "category": "Education",
+    "description": "Educate students in schools, colleges, or universities in various subjects.",
+    "salaryRange": "₹3–7 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "professor",
+    "title": "Professor",
+    "category": "Education",
+    "description": "Teach and research in higher education institutions and universities.",
+    "salaryRange": "₹6–12 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "chartered-accountant",
+    "title": "Chartered Accountant",
+    "category": "Finance",
+    "description": "Advise businesses on financial matters, auditing, and taxation.",
+    "salaryRange": "₹7–15 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "investment-banker",
+    "title": "Investment Banker",
+    "category": "Finance",
+    "description": "Manage investments, raise capital, and provide strategic financial advice.",
+    "salaryRange": "₹10–25 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "content-writer",
+    "title": "Content Writer",
+    "category": "Media",
+    "description": "Write engaging and informative content for blogs, websites, and social media.",
+    "salaryRange": "₹2–5 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "journalist",
+    "title": "Journalist",
+    "category": "Media",
+    "description": "Investigate and report news stories through print, broadcast, or online media.",
+    "salaryRange": "₹3–8 LPA",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "digital-marketer",
+    "title": "Digital Marketer",
+    "category": "Marketing",
+    "description": "Plan and execute online marketing campaigns to drive business growth.",
+    "salaryRange": "₹3–8 LPA",
+    "image": "/images/image1.png"
+  }
+]

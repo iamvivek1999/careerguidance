@@ -1,0 +1,57 @@
+[
+  {
+    "id": "qa-software-engineering",
+    "type": "forum",
+    "title": "Q&A: Software Engineering",
+    "description": "Ask and answer questions about software development, coding, and tech careers.",
+    "posts": 14,
+    "upvotes": 120
+  },
+  {
+    "id": "discussion-healthcare-careers",
+    "type": "forum",
+    "title": "Discussion: Healthcare Careers",
+    "description": "Share insights and discuss trends in the healthcare industry and related professions.",
+    "posts": 8,
+    "upvotes": 85
+  },
+  {
+    "id": "aspiring-data-scientists",
+    "type": "group",
+    "title": "Aspiring Data Scientists",
+    "description": "A group for those interested in Data Science, machine learning, and analytics.",
+    "members": 250
+  },
+  {
+    "id": "creative-arts-professionals",
+    "type": "group",
+    "title": "Creative Arts Professionals",
+    "description": "Connect with others in creative fields like graphic design, writing, and digital art.",
+    "members": 180
+  },
+  {
+    "id": "career-challenge-poll",
+    "type": "poll",
+    "title": "What's your biggest career challenge?",
+    "options": [
+      { "text": "Finding the right path", "votes": 60 },
+      { "text": "Skill development", "votes": 40 },
+      { "text": "Job search strategies", "votes": 30 },
+      { "text": "Networking", "votes": 25 }
+    ]
+  },
+  {
+    "id": "data-scientist-story",
+    "type": "story",
+    "title": "How I became a Data Scientist",
+    "author": "Jane Doe",
+    "content": "My journey from a liberal arts background to a successful career in data science."
+  },
+  {
+    "id": "dream-job-story",
+    "type": "story",
+    "title": "Landing My Dream Job in Tech",
+    "author": "John Smith",
+    "content": "A step-by-step account of how I prepared for and secured my ideal role in the tech industry."
+  }
+]

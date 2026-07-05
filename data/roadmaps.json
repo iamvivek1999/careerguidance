@@ -1,0 +1,50 @@
+[
+  {
+    "id": "software-engineer",
+    "title": "Software Engineer Roadmap",
+    "description": "A comprehensive guide to becoming a software engineer, covering essential skills and career progression.",
+    "steps": [
+      "Learn a programming language (e.g., Python, JavaScript)",
+      "Understand data structures and algorithms",
+      "Build personal projects",
+      "Learn about web development (frontend/backend)",
+      "Explore version control (Git)",
+      "Understand databases",
+      "Practice problem-solving",
+      "Contribute to open source",
+      "Prepare for technical interviews"
+    ]
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist Roadmap",
+    "description": "Navigate the path to becoming a data scientist, from foundational math to advanced machine learning.",
+    "steps": [
+      "Master Python or R",
+      "Learn statistics and probability",
+      "Understand linear algebra and calculus",
+      "Explore data manipulation (Pandas, NumPy)",
+      "Learn machine learning algorithms",
+      "Practice data visualization",
+      "Work with SQL and NoSQL databases",
+      "Develop communication and presentation skills",
+      "Build a portfolio of data science projects"
+    ]
+  },
+  {
+    "id": "ux-designer",
+    "title": "UX Designer Roadmap",
+    "description": "Learn the steps to a successful career in UX design, focusing on user research, prototyping, and usability testing.",
+    "steps": [
+      "Understand UX principles and methodologies",
+      "Learn user research techniques",
+      "Master wireframing and prototyping tools",
+      "Study information architecture",
+      "Practice usability testing",
+      "Develop visual design skills",
+      "Learn about interaction design",
+      "Build a strong portfolio",
+      "Collaborate with developers and product managers"
+    ]
+  }
+]

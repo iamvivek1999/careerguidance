@@ -1,0 +1,29 @@
+[
+  {
+    "id": "jane-doe",
+    "name": "Dr. Jane Doe",
+    "expertise": "Career Counseling, Psychology",
+    "rating": 5,
+    "reviews": 45,
+    "bio": "A seasoned career counselor with over 15 years of experience helping students find their passion.",
+    "imageUrl": "/images/image1.png"
+  },
+  {
+    "id": "john-smith",
+    "name": "John Smith",
+    "expertise": "Software Engineering, Tech Industry",
+    "rating": 4,
+    "reviews": 30,
+    "bio": "An experienced software engineer with a passion for mentoring the next generation of tech talent.",
+    "imageUrl": "/images/image1.png"
+  },
+  {
+    "id": "emily-white",
+    "name": "Emily White",
+    "expertise": "Data Science, Machine Learning",
+    "rating": 5,
+    "reviews": 55,
+    "bio": "A leading data scientist specializing in AI and predictive analytics.",
+    "imageUrl": "/images/image1.png"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "merit-scholarship",
+    "title": "Merit-Based Scholarship",
+    "description": "For students with excellent academic records. Up to 100% tuition fee waiver.",
+    "provider": "Future Scholars Foundation",
+    "amount": "Full Tuition",
+    "deadline": "2025-12-01"
+  },
+  {
+    "id": "need-based-grant",
+    "title": "Need-Based Grant",
+    "description": "Financial assistance for students from economically weaker sections.",
+    "provider": "Community Support Fund",
+    "amount": "Varies",
+    "deadline": "2025-11-15"
+  },
+  {
+    "id": "stem-scholarship",
+    "title": "STEM Innovators Scholarship",
+    "description": "Supporting students pursuing degrees in Science, Technology, Engineering, and Mathematics.",
+    "provider": "Tech Futures Inc.",
+    "amount": "$5,000",
+    "deadline": "2026-01-10"
+  }
+]

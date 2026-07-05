@@ -1,0 +1,36 @@
+[
+  {
+    "id": "upsc",
+    "title": "UPSC Civil Services Exam",
+    "description": "The Union Public Service Commission (UPSC) conducts the Civil Services Examination (CSE) for recruitment to various Civil Services of the Government of India.",
+    "date": "2025-06-03",
+    "eligibility": [
+      "Bachelor's degree from a recognized university",
+      "Age between 21 and 32 years (with relaxations for reserved categories)",
+      "Indian nationality"
+    ],
+    "imageUrl": "/images/image1.png"
+  },
+  {
+    "id": "jee-main",
+    "title": "JEE Main",
+    "description": "The Joint Entrance Examination (JEE) Main is conducted for admission to undergraduate engineering programs at NITs, IIITs, other Centrally Funded Technical Institutions (CFTIs), and various state-funded institutions.",
+    "date": "2025-01-24",
+    "eligibility": [
+      "Passed 10+2 or equivalent examination with Physics, Chemistry, and Mathematics",
+      "No age limit"
+    ],
+    "imageUrl": "/images/image1.png"
+  },
+  {
+    "id": "cat-exam",
+    "title": "CAT Exam",
+    "description": "The Common Admission Test (CAT) is a computer-based test for admission to graduate management programs in India.",
+    "date": "2025-11-26",
+    "eligibility": [
+      "Bachelor's degree with at least 50% marks or equivalent CGPA",
+      "No age limit"
+    ],
+    "imageUrl": "/images/image1.png"
+  }
+]

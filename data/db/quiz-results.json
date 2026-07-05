@@ -1,0 +1,748 @@
+[
+  {
+    "userId": "1762368289143",
+    "username": "student01",
+    "answers": {
+      "section1": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "section2": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "riasecType": "Realistic",
+    "topCareers": [
+      "Mechanical Engineer",
+      "Electrician",
+      "Construction Manager",
+      "Automotive Technician",
+      "Plumber",
+      "Carpenter",
+      "Welder",
+      "Aircraft Mechanic",
+      "HVAC Technician",
+      "Surveyor"
+    ],
+    "report": {
+      "riasecType": "Realistic",
+      "topCareers": [
+        "Mechanical Engineer",
+        "Electrician",
+        "Construction Manager",
+        "Automotive Technician",
+        "Plumber",
+        "Carpenter",
+        "Welder",
+        "Aircraft Mechanic",
+        "HVAC Technician",
+        "Surveyor"
+      ],
+      "interestProfile": "Realistic",
+      "motivators": [
+        {
+          "name": "Financial Rewards",
+          "score": 4
+        },
+        {
+          "name": "Job Security",
+          "score": 4
+        },
+        {
+          "name": "Helping Others",
+          "score": 4
+        },
+        {
+          "name": "Work-Life Balance",
+          "score": 4
+        },
+        {
+          "name": "Leadership",
+          "score": 4
+        },
+        {
+          "name": "Prestige",
+          "score": 4
+        },
+        {
+          "name": "Creativity",
+          "score": 4
+        },
+        {
+          "name": "Autonomy",
+          "score": 4
+        }
+      ],
+      "answers": {
+        "section1": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "section2": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensiveReport": {
+        "coverPage": {
+          "title": "Your Personalized Career Report",
+          "userName": "Test User",
+          "generatedDate": "November 6, 2025",
+          "riasecType": "Realistic"
+        },
+        "executiveSummary": {
+          "interestProfile": "Realistic",
+          "topMotivator": "Financial Rewards",
+          "top3Careers": [
+            "Mechanical Engineer",
+            "Electrician",
+            "Construction Manager"
+          ],
+          "keyInsights": [
+            "Your primary interest type is Realistic, which suggests you thrive in workshops, construction sites, outdoor settings, laboratories.",
+            "Your top motivator is Financial Rewards, indicating what drives you in your career.",
+            "Based on your profile, you're well-suited for careers that involve operating machinery, building structures, repairing equipment, following technical procedures."
+          ]
+        },
+        "personalProfile": {
+          "riasecType": "Realistic",
+          "riasecDescription": "You prefer working with tools, machines, and physical objects. You enjoy hands-on activities and practical problem-solving.",
+          "interests": [
+            "Building and fixing things",
+            "Working outdoors",
+            "Using tools and machinery",
+            "Physical activities"
+          ],
+          "motivators": [
+            {
+              "name": "Financial Rewards",
+              "score": 4,
+              "description": "You value high compensation and financial security as primary motivators in your career."
+            },
+            {
+              "name": "Job Security",
+              "score": 4,
+              "description": "You prioritize stability and long-term employment security in your career choices."
+            },
+            {
+              "name": "Helping Others",
+              "score": 4,
+              "description": "You are motivated by the opportunity to make a positive impact on others' lives."
+            },
+            {
+              "name": "Work-Life Balance",
+              "score": 4,
+              "description": "You value flexibility and the ability to maintain a healthy balance between work and personal life."
+            },
+            {
+              "name": "Leadership",
+              "score": 4,
+              "description": "You are motivated by opportunities to lead, influence, and make strategic decisions."
+            },
+            {
+              "name": "Prestige",
+              "score": 4,
+              "description": "You value recognition, status, and respect that comes with certain career positions."
+            },
+            {
+              "name": "Creativity",
+              "score": 4,
+              "description": "You are motivated by opportunities to express yourself creatively and work on innovative projects."
+            },
+            {
+              "name": "Autonomy",
+              "score": 4,
+              "description": "You value independence and the freedom to manage your own work and make decisions."
+            }
+          ],
+          "workStyle": {
+            "preferredEnvironment": "Workshops, construction sites, outdoor settings, laboratories",
+            "workActivities": [
+              "Operating machinery",
+              "Building structures",
+              "Repairing equipment",
+              "Following technical procedures"
+            ],
+            "strengths": [
+              "Manual dexterity",
+              "Technical skills",
+              "Problem-solving",
+              "Attention to detail"
+            ]
+          }
+        },
+        "recommendedCareers": {
+          "top3Clusters": [
+            {
+              "name": "Primary Career Cluster",
+              "careers": [
+                "Mechanical Engineer",
+                "Electrician",
+                "Construction Manager"
+              ]
+            },
+            {
+              "name": "Secondary Career Cluster",
+              "careers": [
+                "Automotive Technician",
+                "Plumber",
+                "Carpenter"
+              ]
+            },
+            {
+              "name": "Exploratory Career Cluster",
+              "careers": [
+                "Welder",
+                "Aircraft Mechanic",
+                "HVAC Technician"
+              ]
+            }
+          ],
+          "top10Careers": [
+            {
+              "name": "Mechanical Engineer",
+              "description": "Design and develop mechanical systems and devices",
+              "matchScore": 95
+            },
+            {
+              "name": "Electrician",
+              "description": "A career in Electrician",
+              "matchScore": 80
+            },
+            {
+              "name": "Construction Manager",
+              "description": "A career in Construction Manager",
+              "matchScore": 80
+            },
+            {
+              "name": "Automotive Technician",
+              "description": "A career in Automotive Technician",
+              "matchScore": 80
+            },
+            {
+              "name": "Plumber",
+              "description": "A career in Plumber",
+              "matchScore": 80
+            },
+            {
+              "name": "Carpenter",
+              "description": "A career in Carpenter",
+              "matchScore": 80
+            },
+            {
+              "name": "Welder",
+              "description": "A career in Welder",
+              "matchScore": 80
+            },
+            {
+              "name": "Aircraft Mechanic",
+              "description": "A career in Aircraft Mechanic",
+              "matchScore": 80
+            },
+            {
+              "name": "HVAC Technician",
+              "description": "A career in HVAC Technician",
+              "matchScore": 80
+            },
+            {
+              "name": "Surveyor",
+              "description": "A career in Surveyor",
+              "matchScore": 80
+            }
+          ],
+          "secondaryMatches": []
+        },
+        "actionPlan": {
+          "educationalGuidance": {
+            "recommendedMajors": [
+              "Mechanical Engineering",
+              "Civil Engineering",
+              "Construction Management",
+              "Industrial Technology"
+            ],
+            "relevantSubjects": [
+              "Mathematics",
+              "Physics",
+              "Technical Drawing",
+              "Engineering"
+            ],
+            "degrees": [
+              "Bachelor of Engineering",
+              "Associate in Applied Science",
+              "Technical Certificate"
+            ]
+          },
+          "skillBuilding": {
+            "technicalSkills": [
+              "CAD Software",
+              "Welding",
+              "Machine Operation",
+              "Technical Drawing"
+            ],
+            "softSkills": [
+              "Problem-solving",
+              "Attention to Detail",
+              "Manual Dexterity"
+            ],
+            "extracurricularSuggestions": [
+              "Join Technical Clubs",
+              "Apprenticeships",
+              "Workshop Projects"
+            ]
+          },
+          "thirtyDayChecklist": [
+            {
+              "task": "Research your top 3 career matches in detail",
+              "completed": false
+            },
+            {
+              "task": "Connect with at least 2 professionals in your top career fields",
+              "completed": false
+            },
+            {
+              "task": "Explore educational requirements and programs for your top careers",
+              "completed": false
+            },
+            {
+              "task": "Identify 3-5 key skills you need to develop",
+              "completed": false
+            },
+            {
+              "task": "Create a detailed 6-month career action plan",
+              "completed": false
+            },
+            {
+              "task": "Join relevant professional organizations or online communities",
+              "completed": false
+            },
+            {
+              "task": "Attend a career fair or networking event",
+              "completed": false
+            },
+            {
+              "task": "Shadow a professional in your top career choice (if possible)",
+              "completed": false
+            },
+            {
+              "task": "Update your resume/CV with relevant experiences",
+              "completed": false
+            },
+            {
+              "task": "Set up informational interviews with professionals",
+              "completed": false
+            }
+          ]
+        },
+        "disclaimer": "This report is generated based on your quiz responses and is intended for informational and exploratory purposes only. Career decisions should be made in consultation with career counselors, mentors, and after thorough research. Individual results may vary, and this report should be used as a starting point for career exploration rather than a definitive career path."
+      }
+    },
+    "id": "1762371270405",
+    "completedAt": "2025-11-05T19:34:30.405Z"
+  },
+  {
+    "userId": "1762368289143",
+    "username": "student01",
+    "answers": {
+      "section1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "section2": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "riasecType": "Realistic",
+    "topCareers": [
+      "Mechanical Engineer",
+      "Electrician",
+      "Construction Manager",
+      "Automotive Technician",
+      "Plumber",
+      "Carpenter",
+      "Welder",
+      "Aircraft Mechanic",
+      "HVAC Technician",
+      "Surveyor"
+    ],
+    "report": {
+      "riasecType": "Realistic",
+      "topCareers": [
+        "Mechanical Engineer",
+        "Electrician",
+        "Construction Manager",
+        "Automotive Technician",
+        "Plumber",
+        "Carpenter",
+        "Welder",
+        "Aircraft Mechanic",
+        "HVAC Technician",
+        "Surveyor"
+      ],
+      "interestProfile": "Realistic",
+      "motivators": [
+        {
+          "name": "Financial Rewards",
+          "score": 5
+        },
+        {
+          "name": "Job Security",
+          "score": 5
+        },
+        {
+          "name": "Helping Others",
+          "score": 5
+        },
+        {
+          "name": "Work-Life Balance",
+          "score": 5
+        },
+        {
+          "name": "Leadership",
+          "score": 5
+        },
+        {
+          "name": "Prestige",
+          "score": 5
+        },
+        {
+          "name": "Creativity",
+          "score": 5
+        },
+        {
+          "name": "Autonomy",
+          "score": 5
+        }
+      ],
+      "answers": {
+        "section1": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "section2": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "comprehensiveReport": {
+        "coverPage": {
+          "title": "Your Personalized Career Report",
+          "userName": "Test User",
+          "generatedDate": "November 7, 2025",
+          "riasecType": "Realistic"
+        },
+        "executiveSummary": {
+          "interestProfile": "Realistic",
+          "topMotivator": "Financial Rewards",
+          "top3Careers": [
+            "Mechanical Engineer",
+            "Electrician",
+            "Construction Manager"
+          ],
+          "keyInsights": [
+            "Your primary interest type is Realistic, which suggests you thrive in workshops, construction sites, outdoor settings, laboratories.",
+            "Your top motivator is Financial Rewards, indicating what drives you in your career.",
+            "Based on your profile, you're well-suited for careers that involve operating machinery, building structures, repairing equipment, following technical procedures."
+          ]
+        },
+        "personalProfile": {
+          "riasecType": "Realistic",
+          "riasecDescription": "You prefer working with tools, machines, and physical objects. You enjoy hands-on activities and practical problem-solving.",
+          "interests": [
+            "Building and fixing things",
+            "Working outdoors",
+            "Using tools and machinery",
+            "Physical activities"
+          ],
+          "motivators": [
+            {
+              "name": "Financial Rewards",
+              "score": 5,
+              "description": "You value high compensation and financial security as primary motivators in your career."
+            },
+            {
+              "name": "Job Security",
+              "score": 5,
+              "description": "You prioritize stability and long-term employment security in your career choices."
+            },
+            {
+              "name": "Helping Others",
+              "score": 5,
+              "description": "You are motivated by the opportunity to make a positive impact on others' lives."
+            },
+            {
+              "name": "Work-Life Balance",
+              "score": 5,
+              "description": "You value flexibility and the ability to maintain a healthy balance between work and personal life."
+            },
+            {
+              "name": "Leadership",
+              "score": 5,
+              "description": "You are motivated by opportunities to lead, influence, and make strategic decisions."
+            },
+            {
+              "name": "Prestige",
+              "score": 5,
+              "description": "You value recognition, status, and respect that comes with certain career positions."
+            },
+            {
+              "name": "Creativity",
+              "score": 5,
+              "description": "You are motivated by opportunities to express yourself creatively and work on innovative projects."
+            },
+            {
+              "name": "Autonomy",
+              "score": 5,
+              "description": "You value independence and the freedom to manage your own work and make decisions."
+            }
+          ],
+          "workStyle": {
+            "preferredEnvironment": "Workshops, construction sites, outdoor settings, laboratories",
+            "workActivities": [
+              "Operating machinery",
+              "Building structures",
+              "Repairing equipment",
+              "Following technical procedures"
+            ],
+            "strengths": [
+              "Manual dexterity",
+              "Technical skills",
+              "Problem-solving",
+              "Attention to detail"
+            ]
+          }
+        },
+        "recommendedCareers": {
+          "top3Clusters": [
+            {
+              "name": "Primary Career Cluster",
+              "careers": [
+                "Mechanical Engineer",
+                "Electrician",
+                "Construction Manager"
+              ]
+            },
+            {
+              "name": "Secondary Career Cluster",
+              "careers": [
+                "Automotive Technician",
+                "Plumber",
+                "Carpenter"
+              ]
+            },
+            {
+              "name": "Exploratory Career Cluster",
+              "careers": [
+                "Welder",
+                "Aircraft Mechanic",
+                "HVAC Technician"
+              ]
+            }
+          ],
+          "top10Careers": [
+            {
+              "name": "Mechanical Engineer",
+              "description": "Design and develop mechanical systems and devices",
+              "matchScore": 95
+            },
+            {
+              "name": "Electrician",
+              "description": "A career in Electrician",
+              "matchScore": 80
+            },
+            {
+              "name": "Construction Manager",
+              "description": "A career in Construction Manager",
+              "matchScore": 80
+            },
+            {
+              "name": "Automotive Technician",
+              "description": "A career in Automotive Technician",
+              "matchScore": 80
+            },
+            {
+              "name": "Plumber",
+              "description": "A career in Plumber",
+              "matchScore": 80
+            },
+            {
+              "name": "Carpenter",
+              "description": "A career in Carpenter",
+              "matchScore": 80
+            },
+            {
+              "name": "Welder",
+              "description": "A career in Welder",
+              "matchScore": 80
+            },
+            {
+              "name": "Aircraft Mechanic",
+              "description": "A career in Aircraft Mechanic",
+              "matchScore": 80
+            },
+            {
+              "name": "HVAC Technician",
+              "description": "A career in HVAC Technician",
+              "matchScore": 80
+            },
+            {
+              "name": "Surveyor",
+              "description": "A career in Surveyor",
+              "matchScore": 80
+            }
+          ],
+          "secondaryMatches": []
+        },
+        "actionPlan": {
+          "educationalGuidance": {
+            "recommendedMajors": [
+              "Mechanical Engineering",
+              "Civil Engineering",
+              "Construction Management",
+              "Industrial Technology"
+            ],
+            "relevantSubjects": [
+              "Mathematics",
+              "Physics",
+              "Technical Drawing",
+              "Engineering"
+            ],
+            "degrees": [
+              "Bachelor of Engineering",
+              "Associate in Applied Science",
+              "Technical Certificate"
+            ]
+          },
+          "skillBuilding": {
+            "technicalSkills": [
+              "CAD Software",
+              "Welding",
+              "Machine Operation",
+              "Technical Drawing"
+            ],
+            "softSkills": [
+              "Problem-solving",
+              "Attention to Detail",
+              "Manual Dexterity"
+            ],
+            "extracurricularSuggestions": [
+              "Join Technical Clubs",
+              "Apprenticeships",
+              "Workshop Projects"
+            ]
+          },
+          "thirtyDayChecklist": [
+            {
+              "task": "Research your top 3 career matches in detail",
+              "completed": false
+            },
+            {
+              "task": "Connect with at least 2 professionals in your top career fields",
+              "completed": false
+            },
+            {
+              "task": "Explore educational requirements and programs for your top careers",
+              "completed": false
+            },
+            {
+              "task": "Identify 3-5 key skills you need to develop",
+              "completed": false
+            },
+            {
+              "task": "Create a detailed 6-month career action plan",
+              "completed": false
+            },
+            {
+              "task": "Join relevant professional organizations or online communities",
+              "completed": false
+            },
+            {
+              "task": "Attend a career fair or networking event",
+              "completed": false
+            },
+            {
+              "task": "Shadow a professional in your top career choice (if possible)",
+              "completed": false
+            },
+            {
+              "task": "Update your resume/CV with relevant experiences",
+              "completed": false
+            },
+            {
+              "task": "Set up informational interviews with professionals",
+              "completed": false
+            }
+          ]
+        },
+        "disclaimer": "This report is generated based on your quiz responses and is intended for informational and exploratory purposes only. Career decisions should be made in consultation with career counselors, mentors, and after thorough research. Individual results may vary, and this report should be used as a starting point for career exploration rather than a definitive career path."
+      }
+    },
+    "id": "1762493747723",
+    "completedAt": "2025-11-07T05:35:47.723Z"
+  }
+]

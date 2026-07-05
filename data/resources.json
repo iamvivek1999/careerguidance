@@ -1,0 +1,82 @@
+[
+  {
+    "id": "job-interview-tips",
+    "type": "article",
+    "title": "Top 10 Tips for a Successful Job Interview",
+    "category": "Career Tips",
+    "content": "Mastering the job interview is crucial. This article covers key strategies from preparation to follow-up.",
+    "url": "#"
+  },
+  {
+    "id": "ai-healthcare-future",
+    "type": "article",
+    "title": "Understanding the Future of AI in Healthcare",
+    "category": "Industry Trends",
+    "content": "Explore how artificial intelligence is transforming the healthcare industry and creating new career opportunities.",
+    "url": "#"
+  },
+  {
+    "id": "software-engineer-day",
+    "type": "video",
+    "title": "Day in the Life of a Software Engineer",
+    "category": "Career Insights",
+    "content": "Watch to learn what a typical day looks like for a software engineer, from coding to team meetings.",
+    "url": "#"
+  },
+  {
+    "id": "data-science-explained",
+    "type": "video",
+    "title": "Explaining Data Science in 5 Minutes",
+    "category": "Fundamentals",
+    "content": "A quick overview of the Data Science field, its importance, and key concepts.",
+    "url": "#"
+  },
+  {
+    "id": "networking-essentials",
+    "type": "podcast",
+    "title": "The Career Growth Show - Episode 1: Networking Essentials",
+    "category": "Professional Development",
+    "content": "Learn the art of professional networking and how it can boost your career.",
+    "url": "#"
+  },
+  {
+    "id": "remote-work-trends",
+    "type": "podcast",
+    "title": "Future of Work Podcast - Episode 15: Remote Work Trends",
+    "category": "Industry Trends",
+    "content": "Discussing the latest trends and challenges in remote work and its impact on the global workforce.",
+    "url": "#"
+  },
+  {
+    "id": "resume-guide",
+    "type": "ebook",
+    "title": "Resume Writing Guide",
+    "category": "Job Search",
+    "content": "A comprehensive guide to crafting a compelling resume that stands out to employers.",
+    "url": "#"
+  },
+  {
+    "id": "interview-checklist",
+    "type": "ebook",
+    "title": "Interview Preparation Checklist",
+    "category": "Job Search",
+    "content": "A checklist to ensure you're fully prepared for your next job interview.",
+    "url": "#"
+  },
+  {
+    "id": "skill-development-news",
+    "type": "news",
+    "title": "New Government Initiatives for Skill Development",
+    "category": "Policy",
+    "content": "Updates on recent government programs aimed at enhancing workforce skills.",
+    "url": "#"
+  },
+  {
+    "id": "tech-job-growth",
+    "type": "news",
+    "title": "Tech Industry Sees Record Job Growth in Q3",
+    "category": "Industry News",
+    "content": "A report on the significant growth in tech sector employment during the last quarter.",
+    "url": "#"
+  }
+]

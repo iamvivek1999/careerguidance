@@ -1,0 +1,29 @@
+[
+  {
+    "username": "admin01",
+    "password": "admin123",
+    "email": "admin@mycareerbuddy.com",
+    "name": "Admin User",
+    "role": "admin",
+    "id": "1762368289141",
+    "createdAt": "2025-11-05T18:44:49.141Z"
+  },
+  {
+    "username": "student01",
+    "password": "stud123",
+    "email": "student01@example.com",
+    "name": "Student One",
+    "role": "student",
+    "id": "1762368289143",
+    "createdAt": "2025-11-05T18:44:49.143Z"
+  },
+  {
+    "username": "student02",
+    "password": "stud456",
+    "email": "student02@example.com",
+    "name": "Student Two",
+    "role": "student",
+    "id": "1762368289145",
+    "createdAt": "2025-11-05T18:44:49.145Z"
+  }
+]

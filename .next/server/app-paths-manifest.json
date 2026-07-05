@@ -1,0 +1,10 @@
+{
+  "/discover-careers/page": "app/discover-careers/page.js",
+  "/page": "app/page.js",
+  "/courses-academics/page": "app/courses-academics/page.js",
+  "/api/courses-data/route": "app/api/courses-data/route.js",
+  "/exams-entrance-tests/page": "app/exams-entrance-tests/page.js",
+  "/api/exams-data/route": "app/api/exams-data/route.js",
+  "/roadmaps/page": "app/roadmaps/page.js",
+  "/career-quiz/page": "app/career-quiz/page.js"
+}
